@@ -1,9 +1,9 @@
 ###Getting Started
 To launch up Gazebo with an ArDrone and a landing pad., execute
 ```
-roslaunch lab5 landing_pad.launch
+roslaunch intro_to_robotics landing_pad.launch
 ```
-Take a look at the file [src/lab5/scripts/example.py] (https://github.com/IRLL/IntroToRobotics/blob/master/src/lab5/scripts/example.py). You can use this code as a starting point.
+Take a look at the file [nodes/ardrone_example.py] (https://github.com/IRLL/IntroToRobotics/blob/master/nodes/ardrone_example.py). You can use this code as a starting point.
 
 ###ArDrone Cameras
 The ArDrone has two cameras, a forward-facing one and a downward-facing one. You will be using the bottom camera for this lab. Unfortunately, you can only view one camera at a time with the ArDrone. To switch the active camera, run
