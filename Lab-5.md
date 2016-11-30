@@ -19,22 +19,5 @@ The ArDrone is controlled via a `Twist` message sent to the `/cmd_vel` topic, si
  - **twist.linear.z** – to move up/down
  - **twist.angular.z** – to rotate
 
-####Keyboard Controller
-You can run
-```
-rosrun ardrone_tutorials keyboard_controller.py
-```
-to fly the ardrone around with a keyboard. The controls are as follows:
-* **E** – Pitch Forward
-* **D** – Pitch Backward
-* **S** – Roll Left
-* **F** – Roll Right
-* **W** – Yaw Left
-* **R** – Yaw Right
-* **Q** – Increase Altitude
-* **A** – Decrease Altitude
-* **Y** – Takeoff
-* **H** – Land
-
 ###ArDrone Sensors
 If you're interested, there are a bunch of other topics the ArDrone publishes such as battery info, elevation, current status. You can take a look at the [official documentation] (http://ardrone-autonomy.readthedocs.org/en/latest/reading.html). However, some of the topics are slightly different between the simulated ArDrone and the real one, so the documentation may not be completely correct.
