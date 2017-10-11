@@ -38,4 +38,4 @@ replace `<turtlebot_ip>` and `<turtlebot_hostname>` with the ip address and host
 We have now configured our laptop to look towards the turtlebot for the rosmaster server, configured our ROS_IP so the turtlebot's nodes know the ip address of our computer, and we've modified our `/etc/hosts` file so we can resolve the turtlebot's hostname.
 
 # Troubleshooting
-The `roswtf` command is your friend. Your network setup is ok  IF AND ONLY IF `roswtf` completes without any errors. If there are problems with your network setup, `roswtf` will either stall out or it will return errors.
+The `roswtf` command is your friend. It will let you know if any nodes are having trouble talking to each other.
